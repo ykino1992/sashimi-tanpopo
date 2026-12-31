@@ -1,0 +1,38 @@
+{
+ "name": "Just Put Dandelions on Sashimi",
+ "short_name": "Dandelions",
+ "description": "Sashimi comes down the belt. You put a dandelion on it. A real job. Probably. Free, plays in your browser.",
+ "lang": "en",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "background_color": "#ffd21f",
+ "theme_color": "#0f4f48",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
